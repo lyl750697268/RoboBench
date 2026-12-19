@@ -4,6 +4,15 @@ These results come from the cited evaluation reports. Compare scores within
 one protocol. The [ECCV 2026 leaderboard](https://robo-bench.github.io/#leaderboard)
 uses the RoboBench release's own tasks, prompts, and scoring.
 
+## Physical Intelligence · π₁ Vision-Language Benchmark Suite
+
+[π₁: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
+(December 16, 2026) cites RoboBench and includes it among the 38 public
+vision-language and embodied reasoning benchmarks used to evaluate π₁
+alongside frontier multimodal models. The blog post reports aggregate
+suite and capability-category scores rather than a standalone
+per-benchmark RoboBench table.
+
 ## ACE Robotics · Natural-language planning
 
 [ACE-Brain-0.7, Appendix A.2 and Tables 2, 9, and 10](https://arxiv.org/pdf/2611.26519)

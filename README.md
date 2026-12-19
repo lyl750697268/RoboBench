@@ -35,6 +35,7 @@ RoboBench evaluates how multimodal large language models understand instructions
 
 ## 📰 News
 
+- **2026.12** — Physical Intelligence cites and includes RoboBench among the evaluation benchmarks for [π₁](https://www.pi.website/blog/pi1).
 - **2026.11** — [ACE-Brain-0.7](https://arxiv.org/abs/2611.26519) reports task decomposition, next-subtask prediction, and step completion results on 3,979 RoboBench questions.
 - **2026.09** — Li Auto reports results for two [ME-VLM variants](https://arxiv.org/html/2609.24526#S6), also presented in the [ME-Brain-1.0](https://arxiv.org/html/2609.24271#S7) cognitive-core evaluation.
 - **2026.09** — The ECCV 2026 poster is available as a [PDF](https://robo-bench.github.io/static/pdfs/robobench_eccv2026_poster.pdf) and on the [ECCV poster page](https://eccv.ecva.net/virtual/2026/poster/4213).
@@ -69,6 +70,7 @@ The official results include score tables and raw model outputs covering proprie
 
 | Team | Models | Reported evaluation |
 | --- | --- | --- |
+| Physical Intelligence | [π₁](https://www.pi.website/blog/pi1) | Cited and included in π₁'s 38-public-benchmark vision-language and embodied reasoning evaluation suite (aggregate suite and category scores reported in the technical blog). |
 | ACE Robotics | [ACE-Brain-0.7](https://arxiv.org/abs/2611.26519) | Task decomposition, next-subtask prediction, and step completion on 3,979 questions. The first two tasks use natural-language answers. |
 | Li Auto | [ME-VLM 4B and 35B-A3B](https://arxiv.org/html/2609.24526#S6) | Planning, perception, and affordance, plus error analysis for 35B-A3B. The same results appear in the [ME-Brain-1.0](https://arxiv.org/html/2609.24271#S7) report. |
 | Tencent | [HY-Embodied](https://github.com/Tencent-Hunyuan/HY-Embodied) | RoboBench-MCQ and RoboBench-Planning for the 0.5 MoT-2B, 0.5 A30B, and VLM-1.0 A3B variants. |
